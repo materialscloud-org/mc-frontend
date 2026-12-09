@@ -32,22 +32,20 @@ const breadcrumbs = [
 
       <table class="min-w-full">
         <tbody>
-          {
-            contacts.map((c) => {
-              const href = c.link.includes("@") ? `mailto:${c.link}` : c.link;
+          {contacts.map((c) => {
+            const href = c.link.includes("@") ? `mailto:${c.link}` : c.link;
 
-              return (
-                <tr class="odd:bg-gray-50">
-                  <td class="p-2 py-2">
-                    <a href={href} target="_blank" rel="noopener noreferrer">
-                      {c.name}
-                    </a>
-                  </td>
-                  <td class="py-2" set:html={c.desc} />
-                </tr>
-              );
-            })
-          }
+            return (
+              <tr class="odd:bg-gray-50">
+                <td class="p-2 py-2">
+                  <a href={href} target="_blank" rel="noopener noreferrer">
+                    {c.name}
+                  </a>
+                </td>
+                <td class="py-2" set:html={c.desc} />
+              </tr>
+            );
+          })}
         </tbody>
       </table>
     </section>
@@ -56,89 +54,62 @@ const breadcrumbs = [
       <h2 class="text-3xl">Team</h2>
       <hr class="border-t border-gray-300 mb-6" />
 
-      <div class="flex flex-wrap gap-6">
-        <h3 class="w-full">Project Leaders</h3>
-        {
-          projectLeaders.map((p) => (
-            <div class={flexContainerStyle}>
-              <img
-                src={p.img}
-                alt={p.name}
-                loading="lazy"
-                class={personImageStyle}
-              />
-              <div class={personDetailsStyle}>
-                <h4>{p.name}</h4>
-                <p class={personTitleStyle}>{p.title}</p>
-                <div>
-                  {p.websites.map((w) => (
-                    <a href={w.url} target="_blank" class={websiteLinkStyle}>
-                      {w.label}
-                    </a>
-                  ))}
-                </div>
-              </div>
-            </div>
-          ))
-        }
-      </div>
-
       <div class="flex flex-wrap gap-6 mt-12">
-        <h3 class="w-full">Team Leaders</h3>
-        {
-          teamLeaders.map((p) => (
-            <div class={flexContainerStyle}>
-              <img
-                src={p.img}
-                alt={p.name}
-                loading="lazy"
-                class={personImageStyle}
-              />
-              <div class={personDetailsStyle}>
-                <h4>{p.name}</h4>
-                <p class={personTitleStyle}>{p.title}</p>
-                <div>
-                  {p.websites.map((w) => (
-                    <a href={w.url} target="_blank" class={websiteLinkStyle}>
-                      {w.label}
-                    </a>
-                  ))}
-                </div>
+        <h3 class="w-full">Project Leads</h3>
+        {teamLeaders.map((p) => (
+          <div class={flexContainerStyle}>
+            <img
+              src={p.img}
+              alt={p.name}
+              loading="lazy"
+              class={personImageStyle}
+            />
+            <div class={personDetailsStyle}>
+              <h4>{p.name}</h4>
+              <p class={personTitleStyle}>{p.title}</p>
+              <div>
+                {p.websites.map((w) => (
+                  <a href={w.url} target="_blank" class={websiteLinkStyle}>
+                    {w.label}
+                  </a>
+                ))}
               </div>
             </div>
-          ))
-        }
+          </div>
+        ))}
       </div>
 
       <div class="flex flex-wrap gap-6 mt-12">
         <h3 class="w-full">Core Developers</h3>
-        {
-          coreDevelopers.map((p) => (
-            <div class={flexContainerStyle}>
-              <img
-                src={p.img}
-                alt={p.name}
-                loading="lazy"
-                class={personImageStyle}
-              />
-              <div class={personDetailsStyle}>
-                <h4>{p.name}</h4>
-                <p class={personTitleStyle}>{p.title}</p>
-                <div>
-                  {p.websites.map((w) => (
-                    <a href={w.url} target="_blank" class={websiteLinkStyle}>
-                      {w.label}
-                    </a>
-                  ))}
-                </div>
+        {coreDevelopers.map((p) => (
+          <div class={flexContainerStyle}>
+            <img
+              src={p.img}
+              alt={p.name}
+              loading="lazy"
+              class={personImageStyle}
+            />
+            <div class={personDetailsStyle}>
+              <h4>{p.name}</h4>
+              <p class={personTitleStyle}>{p.title}</p>
+              <div>
+                {p.websites.map((w) => (
+                  <a href={w.url} target="_blank" class={websiteLinkStyle}>
+                    {w.label}
+                  </a>
+                ))}
               </div>
             </div>
-          ))
-        }
+          </div>
+        ))}
       </div>
 
       <h3>Former Members</h3>
       <ul>
+        <li>Kristjan Eimre (2022-2026), formerly PSI.</li>
+        <li>Xing Wang (2022-2025), formerly PSI.</li>
+        <li>Jusong Yu (2021-2025), formerly PSI.</li>
+        <li>Valeria Granata (2019-2025), formerly EPFL.</li>
         <li>Dou Du (2019-2024), formerly THEOS, EPFL.</li>
         <li>François Liot (2021-2023), formerly THEOS, EPFL.</li>
         <li>
@@ -197,19 +168,27 @@ const breadcrumbs = [
         <li>
           <a
             href="https://www.hpc.cineca.it/staff/bologna-2/affinito-fabio/"
-            target="_blank">Fabio Affinito</a
-          > (CINECA, Italy)
+            target="_blank"
+          >
+            Fabio Affinito
+          </a>{" "}
+          (CINECA, Italy)
         </li>
         <li>
-          <a href="http://people.epfl.ch/sara.bonella" target="_blank"
-            >Sara Bonella</a
-          > (EPFL and CECAM, Switzerland)
+          <a href="http://people.epfl.ch/sara.bonella" target="_blank">
+            Sara Bonella
+          </a>{" "}
+          (EPFL and CECAM, Switzerland)
         </li>
         <li>
           <a
             href="https://www.hpc.cineca.it/staff/gorni-tommaso/"
-            target="_blank">Tommaso Gorni</a
-          > (CINECA, Italy) (representative of the Materials Cloud Archive developers)
+            target="_blank"
+          >
+            Tommaso Gorni
+          </a>{" "}
+          (CINECA, Italy) (representative of the Materials Cloud Archive
+          developers)
         </li>
         <li>
           <a
@@ -229,14 +208,20 @@ const breadcrumbs = [
         <li>
           <a
             href="https://www.psi.ch/en/lms/people/giovanni-pizzi"
-            target="_blank">Giovanni Pizzi</a
-          > (PSI, Switzerland)
+            target="_blank"
+          >
+            Giovanni Pizzi
+          </a>{" "}
+          (PSI, Switzerland)
         </li>
         <li>
           <a
             href="https://itp.phys.ethz.ch/people/person-detail.html?persid=90106"
-            target="_blank">Joost VandeVondele</a
-          > (ETHZ and CSCS, Switzerland)
+            target="_blank"
+          >
+            Joost VandeVondele
+          </a>{" "}
+          (ETHZ and CSCS, Switzerland)
         </li>
         <li>
           <a
@@ -274,7 +259,7 @@ const breadcrumbs = [
       </ul>
     </section>
 
-    <section class="space-y-4">
+    <!-- <section class="space-y-4">
       <h2 class="text-3xl">Materials Cloud@HPC Board</h2>
       <hr class="border-t border-gray-300 mb-6" />
       <h3>
@@ -307,6 +292,6 @@ const breadcrumbs = [
           > (CSCS, Switzerland)
         </li>
       </ul>
-    </section>
+    </section> -->
   </div>
 </Layout>
