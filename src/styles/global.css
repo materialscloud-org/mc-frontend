@@ -38,6 +38,10 @@
     border-color: var(--entry-border);
   }
 
+  .entry-container-carousel a {
+    @apply p-2;
+  }
+  
   .entry-info-container {
     @apply flex flex-col flex-1 sm:ml-4 items-center sm:items-start;
   }
