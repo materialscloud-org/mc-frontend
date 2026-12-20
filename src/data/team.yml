@@ -16,24 +16,18 @@ teamLeaders:
   - name: Nicola Marzari
     img: images/team/nicola_marzari.png
     title: |
-      Chair, Theory and Simulation of Materials, EPFL
+      Cavendish Professor of Physics, University of Cambridge<br>
       Director, National Centre for Competence in Research NCCR MARVEL, EPFL
-      Laboratory Head, Laboratory for Materials Simulations, PSI.
-      Cavendish Professor of Physics at Cambridge.
     websites:
-      - url: http://people.epfl.ch/nicola.marzari
-        label: epfl.ch
-      - url: http://nccr-marvel.ch/en/people/profile/nicola-marzari
-        label: nccr-marvel.ch
-      - url: https://www.psi.ch/en/lms/people/nicola-marzari
-        label: psi.ch
       - url: https://www.phy.cam.ac.uk/profile/prof-nicola-marzari/
         label: cambridge.ac.uk
+      - url: http://nccr-marvel.ch/en/people/profile/nicola-marzari
+        label: nccr-marvel.ch
 
   - name: Thomas Schulthess
     img: images/team/thomas_schilthess.png
     title: |
-      Full Professor of computational physics, ETH
+      Full Professor of computational physics, ETH<br>
       Director, Swiss National Supercomputing Center, CSCS
     websites:
       - url: http://www.itp.phys.ethz.ch/people/professors/schulthess.html
