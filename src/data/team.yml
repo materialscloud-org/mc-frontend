@@ -16,7 +16,7 @@ teamLeaders:
   - name: Nicola Marzari
     img: images/team/nicola_marzari.png
     title: |
-      Cavendish Professor of Physics, University of Cambridge<br>
+      Cavendish Professor of Physics, University of Cambridge;
       Director, National Centre for Competence in Research NCCR MARVEL, EPFL
     websites:
       - url: https://www.phy.cam.ac.uk/profile/prof-nicola-marzari/
@@ -27,7 +27,7 @@ teamLeaders:
   - name: Thomas Schulthess
     img: images/team/thomas_schilthess.png
     title: |
-      Full Professor of computational physics, ETH<br>
+      Full Professor of computational physics, ETH;
       Director, Swiss National Supercomputing Center, CSCS
     websites:
       - url: http://www.itp.phys.ethz.ch/people/professors/schulthess.html
